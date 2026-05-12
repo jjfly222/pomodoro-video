@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pacman -S tmux)",
+      "Bash(gh auth *)",
+      "Bash(git --version)"
+    ]
+  }
+}

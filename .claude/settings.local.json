@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Bash(curl -s https://raw.githubusercontent.com/MiniMax-AI/cli/main/README.md)",
+      "Bash(curl -sI https://github.com/MiniMax-AI/cli)",
+      "Bash(git clone *)",
+      "Bash(ls /usr/bin/tmux 2>/dev/null && echo \"tmux exists\" || echo \"tmux not found\")",
+      "Read(//usr/bin/**)",
+      "Bash(brew --version)",
+      "Bash(git add *)"
+    ]
+  },
+  "teammateMode": "tmux"
+}
