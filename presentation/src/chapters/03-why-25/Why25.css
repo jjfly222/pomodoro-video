@@ -1,0 +1,193 @@
+/* ─────────────────────────────────────────────────────────────────
+ * Why-25 Chapter — 为什么是25分钟
+ * ───────────────────────────────────────────────────────────────── */
+
+.cd-scene { position: absolute; inset: 0; display: flex; flex-direction: column; }
+.cd-scene-dark { background: var(--text); color: var(--surface); }
+.cd-scene-light { background: var(--surface); color: var(--text); }
+
+/* ── Step 0: Question ── */
+.cd-center-layout {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cd-question {
+  font-family: var(--font-display-cn);
+  font-size: clamp(56px, 8vw, 120px);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  margin: 0;
+  color: var(--surface);
+}
+
+/* ── Step 1: Graph ── */
+.cd-graph-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+  padding: var(--space-9);
+}
+.cd-graph-title {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-mute);
+}
+.cd-curve-svg { width: min(600px, 90%); }
+.cd-curve-note {
+  font-family: var(--font-display-cn);
+  font-size: clamp(16px, 2.5vw, 22px);
+  color: var(--text-mute);
+  text-align: center;
+  max-width: 480px;
+}
+
+/* ── Step 2: Active interruption ── */
+.cd-interrupt-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+}
+.cd-interrupt-title {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+}
+.cd-timer-ring-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+.cd-ring-svg { width: 180px; height: 180px; }
+.cd-interrupt-text {
+  font-family: var(--font-display-cn);
+  font-size: clamp(20px, 3vw, 28px);
+  color: var(--surface);
+  text-align: center;
+}
+.cd-interrupt-sub {
+  font-family: var(--font-body);
+  font-size: 18px;
+  color: rgba(255,255,255,0.45);
+}
+.cd-arrow-down {
+  font-size: 28px;
+  color: var(--accent);
+  animation: bounce 1.5s ease-in-out infinite;
+}
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+.cd-reset-text {
+  font-family: var(--font-display-cn);
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* ── Step 3: Golden zone ── */
+.cd-zone-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+}
+.cd-zone-num {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  font-size: clamp(96px, 15vw, 180px);
+  font-weight: 500;
+  color: var(--accent);
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+.cd-zone-label {
+  font-family: var(--font-display-cn);
+  font-size: clamp(24px, 3.5vw, 40px);
+  font-weight: 700;
+  color: var(--text);
+}
+.cd-zone-rule {
+  width: 80px;
+  height: 3px;
+  background: var(--accent);
+  margin: var(--space-3) 0;
+}
+.cd-zone-props {
+  display: flex;
+  gap: var(--space-8);
+  margin-top: var(--space-4);
+}
+.cd-zone-prop {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.cd-prop-icon { width: 28px; height: 28px; }
+.cd-prop-text {
+  font-family: var(--font-body);
+  font-size: 16px;
+  color: var(--text-2);
+}
+
+/* ── Step 4: Summary ── */
+.cd-summary-layout {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cd-summary-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-7);
+}
+.cd-sum-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+.cd-sum-num {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  font-size: clamp(48px, 7vw, 80px);
+  font-weight: 500;
+  color: var(--surface);
+  line-height: 1;
+}
+.cd-sum-num.cd-accent { color: var(--accent); }
+.cd-sum-unit {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.45);
+}
+.cd-sum-divider {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  font-size: 32px;
+  color: var(--accent);
+}
+
+/* ── Dots ── */
+.cd-step-dots { position: absolute; bottom: var(--space-7); right: var(--space-9); display: flex; gap: var(--space-2); z-index: 10; }
+.cd-dot { width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,0.3); }
+.cd-dot-active { background: var(--accent); }

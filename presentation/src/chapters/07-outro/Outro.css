@@ -1,0 +1,196 @@
+/* ─────────────────────────────────────────────────────────────────
+ * Outro Chapter — 结语 + CTA
+ * ───────────────────────────────────────────────────────────────── */
+
+.cd-scene { position: absolute; inset: 0; display: flex; flex-direction: column; }
+.cd-scene-dark { background: var(--text); color: var(--surface); }
+.cd-scene-light { background: var(--surface); color: var(--text); }
+
+/* ── Step 0: Not magic ── */
+.cd-outro-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+}
+.cd-outro-kicker {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+}
+.cd-outro-strike {
+  font-family: var(--font-display-cn);
+  font-size: clamp(40px, 6vw, 80px);
+  font-weight: 400;
+  color: rgba(255,255,255,0.35);
+  text-decoration: line-through;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 3px;
+  margin: 0;
+  line-height: 1.2;
+}
+.cd-outro-struct {
+  font-family: var(--font-display-cn);
+  font-size: clamp(56px, 9vw, 128px);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  color: var(--accent);
+}
+.cd-outro-rule {
+  width: 120px;
+  height: 3px;
+  background: var(--accent);
+  margin-top: var(--space-3);
+  animation: scale-in 600ms var(--ease-quart) 800ms backwards;
+}
+@keyframes scale-in {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+/* ── Step 1: Flow ── */
+.cd-flow-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+  padding: var(--space-9);
+}
+.cd-flow-title {
+  font-family: var(--font-display-cn);
+  font-size: clamp(22px, 3.5vw, 44px);
+  font-weight: 700;
+  color: var(--text);
+  text-align: center;
+  line-height: 1.3;
+}
+.cd-flow-arrow-down {
+  font-size: 32px;
+  color: var(--accent);
+  animation: bounce 2s ease-in-out infinite;
+}
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+.cd-flow-reason {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+.cd-flow-reason-text {
+  font-family: var(--font-body);
+  font-size: 18px;
+  color: var(--text-mute);
+}
+.cd-flow-reason-highlight {
+  font-family: var(--font-display-cn);
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 700;
+  color: var(--accent);
+}
+.cd-flow-cta {
+  font-family: var(--font-display-cn);
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 700;
+  color: var(--text);
+}
+.cd-flow-tools {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+  padding-top: var(--space-5);
+  border-top: var(--bw-1) solid var(--rule);
+  width: 320px;
+}
+.cd-tool-ment {
+  font-family: var(--font-body);
+  font-size: 16px;
+  color: var(--text-mute);
+}
+.cd-tool-person {
+  font-family: var(--font-display-cn);
+  font-size: clamp(16px, 2vw, 20px);
+  font-weight: 700;
+  color: var(--text-2);
+}
+
+/* ── Step 2: CTA ── */
+.cd-cta-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+}
+.cd-cta-time {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+}
+.cd-cta-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+.cd-cta-step {
+  font-family: var(--font-display-cn);
+  font-size: clamp(28px, 4.5vw, 56px);
+  font-weight: 700;
+  color: var(--surface);
+  text-align: center;
+}
+.cd-cta-equals {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  font-size: 48px;
+  color: rgba(255,255,255,0.25);
+}
+.cd-cta-result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+.cd-cta-tomato {
+  width: clamp(64px, 10vw, 96px);
+  filter: drop-shadow(0 8px 24px rgba(26,58,140,0.4));
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(3deg); }
+}
+.cd-cta-label {
+  font-family: var(--font-display-cn);
+  font-size: clamp(20px, 3vw, 32px);
+  font-weight: 700;
+  color: var(--accent);
+}
+.cd-cta-try {
+  font-family: var(--font-body);
+  font-size: clamp(16px, 2vw, 22px);
+  color: rgba(255,255,255,0.55);
+  text-align: center;
+  max-width: 500px;
+  margin-top: var(--space-3);
+}
+
+/* ── Dots ── */
+.cd-step-dots { position: absolute; bottom: var(--space-7); right: var(--space-9); display: flex; gap: var(--space-2); z-index: 10; }
+.cd-dot { width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,0.3); }
+.cd-dot-active { background: var(--accent); }

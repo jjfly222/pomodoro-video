@@ -1,0 +1,295 @@
+/* ─────────────────────────────────────────────────────────────────
+ * Intro Chapter — 介绍番茄工作法
+ * ───────────────────────────────────────────────────────────────── */
+
+.cd-scene {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+}
+.cd-scene-dark { background: var(--text); color: var(--surface); }
+.cd-scene-light { background: var(--surface); color: var(--text); }
+
+/* ── Step 0: Title ── */
+.cd-title-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+}
+
+.cd-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  color: rgba(255,255,255,0.4);
+}
+
+.cd-main-title {
+  font-family: var(--font-display-cn);
+  font-size: clamp(72px, 10vw, 160px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin: 0;
+  color: var(--surface);
+}
+
+.cd-title-rule {
+  width: 120px;
+  height: 4px;
+  background: var(--accent);
+  animation: scale-in 600ms var(--ease-quart) 500ms backwards;
+  transform-origin: left;
+}
+
+@keyframes scale-in {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+/* ── Step 1: Portrait ── */
+.cd-intro-layout {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-9);
+  padding: var(--space-9);
+}
+
+.cd-portrait-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+.cd-portrait {
+  width: 200px;
+  height: 260px;
+}
+
+.cd-name-tag {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.cd-name-line {
+  width: 40px;
+  height: 2px;
+  background: var(--accent);
+}
+
+.cd-name-text {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  font-size: 18px;
+  color: var(--text);
+}
+
+.cd-info-card {
+  background: var(--surface-2);
+  border: var(--bw-1) solid var(--rule);
+  border-radius: var(--r-card);
+  box-shadow: var(--card-shadow);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  min-width: 260px;
+}
+
+.cd-info-row {
+  display: flex;
+  gap: var(--space-5);
+  align-items: baseline;
+}
+
+.cd-info-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-mute);
+  min-width: 60px;
+}
+
+.cd-info-value {
+  font-family: var(--font-display-cn);
+  font-size: var(--t-body);
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* ── Step 2: Tomato timer ── */
+.cd-timer-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-6);
+}
+
+.cd-tomato-wrap {
+  animation: float-up 1s var(--ease-quart) backwards;
+}
+
+@keyframes float-up {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.cd-tomato-svg {
+  width: clamp(240px, 35vw, 360px);
+  filter: drop-shadow(0 20px 60px rgba(26,58,140,0.25));
+}
+
+.cd-timer-label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.cd-label-rule {
+  width: 60px;
+  height: 2px;
+  background: var(--accent);
+}
+
+.cd-label-text {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  font-size: 18px;
+  color: var(--text-mute);
+}
+
+/* ── Step 3: Cycle ── */
+.cd-cycle-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-6);
+}
+
+.cd-cycle-title {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: var(--space-4);
+}
+
+.cd-cycle-track {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.cd-pomo-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  animation: rise-in 500ms var(--ease-quart) backwards;
+}
+.cd-pomo-block:nth-child(1) { animation-delay: 200ms; }
+.cd-pomo-block:nth-child(2) { animation-delay: 400ms; }
+.cd-pomo-block:nth-child(3) { animation-delay: 600ms; }
+.cd-pomo-block:nth-child(4) { animation-delay: 800ms; }
+.cd-pomo-block:nth-child(5) { animation-delay: 1000ms; }
+
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.cd-pomo-circle {
+  width: 72px;
+  height: 72px;
+}
+
+.cd-pomo-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+}
+
+.cd-arrow-right {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  font-size: 20px;
+  color: var(--accent);
+  margin-top: var(--space-4);
+}
+
+.cd-break-label {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.cd-break-num {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  font-size: 32px;
+  color: var(--surface);
+}
+
+.cd-break-unit {
+  font-family: var(--font-body);
+  font-size: 16px;
+  color: rgba(255,255,255,0.5);
+}
+
+.cd-long-break {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+.cd-long-num {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  font-size: 24px;
+  color: var(--accent);
+}
+
+.cd-long-unit {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: rgba(255,255,255,0.4);
+}
+
+/* ── Dots ── */
+.cd-step-dots {
+  position: absolute;
+  bottom: var(--space-7);
+  right: var(--space-9);
+  display: flex;
+  gap: var(--space-2);
+  z-index: 10;
+}
+.cd-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.3);
+}
+.cd-dot-active {
+  background: var(--accent);
+}

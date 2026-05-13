@@ -1,0 +1,245 @@
+/* ─────────────────────────────────────────────────────────────────
+ * Traps Chapter — 三个坑
+ * ───────────────────────────────────────────────────────────────── */
+
+.cd-scene { position: absolute; inset: 0; display: flex; flex-direction: column; }
+.cd-scene-dark { background: var(--text); color: var(--surface); }
+.cd-scene-light { background: var(--surface); color: var(--text); }
+
+/* ── Step 0: Intro ── */
+.cd-intro-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+}
+.cd-intro-icon { width: 56px; }
+.cd-intro-title {
+  font-family: var(--font-display-cn);
+  font-size: clamp(64px, 9vw, 128px);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1;
+  margin: 0;
+  color: var(--surface);
+}
+.cd-intro-sub {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+}
+
+/* ── Shared trap layout ── */
+.cd-trap-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-6);
+  padding: var(--space-9);
+}
+.cd-trap-num {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  font-size: clamp(48px, 7vw, 80px);
+  font-weight: 500;
+  color: var(--accent);
+  line-height: 1;
+  opacity: 0.6;
+}
+.cd-trap-card {
+  background: var(--surface-2);
+  border: var(--bw-1) solid var(--rule);
+  border-radius: var(--r-card);
+  box-shadow: var(--card-shadow);
+  padding: var(--space-6) var(--space-8);
+  min-width: 360px;
+  text-align: center;
+}
+.cd-card-dark {
+  background: var(--surface-3);
+  border-color: rgba(255,255,255,0.1);
+}
+.cd-trap-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+.cd-warning-icon { width: 28px; }
+.cd-trap-label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-mute);
+}
+.cd-trap-main {
+  font-family: var(--font-display-cn);
+  font-size: clamp(24px, 3.5vw, 40px);
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.3;
+}
+.cd-trap-rule {
+  width: 60px;
+  height: 2px;
+  background: var(--rule);
+}
+.cd-trap-insight {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+.cd-insight-key {
+  font-family: var(--font-body);
+  font-size: 18px;
+  color: var(--text-2);
+}
+.cd-insight-val {
+  font-family: var(--font-display-cn);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--accent);
+}
+.cd-trap-highlight {
+  font-family: var(--font-display-cn);
+  font-size: clamp(18px, 2.5vw, 26px);
+  font-weight: 700;
+  color: var(--text);
+  text-align: center;
+}
+.cd-highlight-warn { color: var(--surface); }
+
+/* ── Step 2: Flow ── */
+.cd-trap-flow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+.cd-flow-item {
+  font-family: var(--font-body);
+  font-size: 16px;
+  color: rgba(255,255,255,0.6);
+  background: rgba(255,255,255,0.06);
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--r-sm);
+}
+.cd-flow-arrow {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  font-size: 22px;
+  color: var(--accent);
+}
+.cd-flow-warn { color: var(--surface); }
+
+/* ── Step 3: Value split ── */
+.cd-value-split {
+  display: flex;
+  align-items: center;
+  gap: var(--space-7);
+}
+.cd-value-pair {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+.cd-value-icon { width: 40px; }
+.cd-value-less {
+  font-family: var(--font-body);
+  font-size: 16px;
+  color: var(--text-faint);
+  text-decoration: line-through;
+}
+.cd-value-more {
+  font-family: var(--font-display-cn);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--accent);
+}
+.cd-value-x { font-size: 18px; color: var(--text-faint); }
+.cd-value-check { font-size: 18px; color: var(--accent); }
+.cd-value-vs {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  font-size: 24px;
+  color: var(--text-faint);
+}
+
+/* ── Step 4: Discovery ── */
+.cd-disc-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-6);
+}
+.cd-disc-title {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+}
+.cd-disc-content {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+}
+.cd-disc-stat {
+  font-family: var(--font-display-cn);
+  font-size: clamp(24px, 3.5vw, 40px);
+  font-weight: 700;
+  color: rgba(255,255,255,0.7);
+}
+.cd-disc-arrow {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  font-size: 28px;
+  color: var(--accent);
+}
+.cd-disc-realization {
+  font-family: var(--font-display-cn);
+  font-size: clamp(28px, 4.5vw, 52px);
+  font-weight: 700;
+  color: var(--surface);
+}
+.cd-bar-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-4);
+  height: 100px;
+  margin-top: var(--space-4);
+}
+.cd-bar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+.cd-bar {
+  width: 32px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 3px 3px 0 0;
+  transition: height 0.6s var(--ease-quart);
+}
+.cd-bar-high { background: var(--accent); }
+.cd-bar-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.4);
+}
+
+/* ── Dots ── */
+.cd-step-dots { position: absolute; bottom: var(--space-7); right: var(--space-9); display: flex; gap: var(--space-2); z-index: 10; }
+.cd-dot { width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,0.3); }
+.cd-dot-active { background: var(--accent); }
