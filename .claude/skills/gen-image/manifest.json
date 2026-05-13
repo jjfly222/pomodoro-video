@@ -1,0 +1,11 @@
+{
+  "name": "gen-image",
+  "version": "1.0.0",
+  "category": "Image Generation",
+  "description": "使用 MiniMax API 生成图片。用户提供图片描述，自动调用 API 生成并保存到项目 image-part 目录。",
+  "homepage": "",
+  "compat": [
+    "claude-code",
+    "claude-ai"
+  ]
+}

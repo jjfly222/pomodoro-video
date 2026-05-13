@@ -1,0 +1,11 @@
+{
+  "name": "gen-image-ref",
+  "version": "1.0.0",
+  "category": "Image Generation",
+  "description": "使用参考图生成新图片（图生图）。用户提供图片描述和参考图路径，AI 保持参考图中的人物/角色特征生成新场景图片。",
+  "homepage": "",
+  "compat": [
+    "claude-code",
+    "claude-ai"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "mmx",
+  "version": "1.0.0",
+  "category": "MiniMax CLI Tools",
+  "description": "MiniMax 多功能 CLI 工具集，支持文本对话、图片生成、视频生成、音乐生成、语音合成、网页搜索、图像理解等功能。",
+  "homepage": "https://platform.minimaxi.com/docs/api-reference",
+  "compat": [
+    "claude-code",
+    "claude-ai"
+  ]
+}
